@@ -1,0 +1,605 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUZIZE TRADING (Pty) Ltd | Mining, Haulage &amp; Transport Solutions</title>
+  <meta name="description" content="Luzize Trading (Pty) Ltd connects serious transport operators with mining, chrome haulage, and side tipper transport opportunities across South Africa.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D4AF37',
+        'on-primary': '#171306',
+        'primary-hover': '#E9C349',
+        'primary-container': '#2A230D',
+        'on-primary-container': '#FFE088',
+        'secondary': '#24242B',
+        'on-secondary': '#F7F7F9',
+        'surface': '#0B0B0D',
+        'on-surface': '#F7F7F9',
+        'surface-container-low': '#121215',
+        'surface-container': '#1A1A1F',
+        'surface-container-high': '#24242B',
+        'on-surface-variant': '#B5B3AD',
+        'outline': '#5E5438',
+        'outline-variant': '#2E2E36',
+        'success': '#2E8555',
+        'on-success': '#FFFFFF',
+        'warning': '#C98A1C',
+        'on-warning': '#171306',
+        'error': '#D9433B',
+        'on-error': '#0B0B0B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mona Sans"', 'sans-serif'],
+        'headline': ['"Mona Sans"', 'sans-serif'],
+        'title': ['"Mona Sans"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-low border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="Home.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded">
+          <svg class="w-10 h-10 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="44" height="44" rx="6" fill="#1A1A1F" stroke="#D4AF37" stroke-width="2"></rect>
+            <path d="M13 13V33H35" stroke="#D4AF37" stroke-width="3.5" stroke-linecap="square"></path>
+            <path d="M21 15H35L23 27H35" stroke="#F7F7F9" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-surface tracking-wide uppercase leading-none">LUZIZE TRADING</span>
+            <span class="font-label text-label-sm text-primary tracking-widest uppercase mt-1 leading-none">(Pty) Ltd</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-gutter-lg" aria-label="Primary navigation">
+          <a href="Home.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">Home</a>
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About Us</a>
+          <a href="#services" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Services</a>
+          <a href="../loads/AvailableLoads.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Available Loads</a>
+          <a href="../apply/TransporterApplication.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Apply Now</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact Us</a>
+          <a href="../admin/AdminDashboard.html" class="font-label text-label-sm text-on-surface-variant hover:text-primary border border-outline-variant px-2.5 py-1 rounded transition-colors duration-state-change">Admin</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="https://wa.me/27767677494" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg uppercase px-gutter-md py-2.5 rounded transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container hover:bg-surface-container-high text-on-surface border border-outline-variant transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden bg-surface-container border-t border-outline-variant px-gutter-md py-gutter-lg">
+        <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
+          <a href="Home.html" class="font-label text-label-lg text-primary py-1">Home</a>
+          <a href="#about" class="mobile-nav-link font-label text-label-lg text-on-surface py-1">About Us</a>
+          <a href="#services" class="mobile-nav-link font-label text-label-lg text-on-surface py-1">Services</a>
+          <a href="../loads/AvailableLoads.html" class="font-label text-label-lg text-on-surface py-1">Available Loads</a>
+          <a href="../apply/TransporterApplication.html" class="font-label text-label-lg text-on-surface py-1">Apply Now</a>
+          <a href="#contact" class="mobile-nav-link font-label text-label-lg text-on-surface py-1">Contact Us</a>
+          <a href="../admin/AdminDashboard.html" class="font-label text-label-lg text-on-surface-variant py-1">Administrator Dashboard</a>
+          <div class="pt-gutter-sm border-t border-outline-variant flex flex-col gap-gutter-sm">
+            <a href="tel:+27767677494" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container-high border border-outline text-on-surface font-label text-label-lg py-2.5 rounded">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+              <span>+27 76 767 7494</span>
+            </a>
+            <a href="https://wa.me/27767677494" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-label text-label-lg py-2.5 rounded">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span>WhatsApp Dispatch</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative bg-surface-container-low border-b border-outline overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="images/image_1.png" alt="Heavy-duty 34-ton side tipper mining trucks transporting chrome ore" class="w-full h-full object-cover opacity-45">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/90 to-surface/40"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section lg:py-24">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start bg-surface-container border border-outline px-3 py-1.5 rounded-full">
+              <span class="w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+              <span class="font-label text-label-sm text-primary uppercase">South African Mining &amp; Haulage</span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance uppercase">
+              POWERING TRANSPORT. CONNECTING OPPORTUNITIES.
+            </h1>
+
+            <p class="font-title text-title-lg text-primary">
+              Reliable Mining, Haulage &amp; Transport Solutions.
+            </p>
+
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+              Luzize Trading (Pty) Ltd connects serious, compliant transport operators with structured mining and heavy-duty haulage opportunities across key South African corridors.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="../loads/AvailableLoads.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg uppercase tracking-wider px-gutter-lg py-3.5 rounded transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">VIEW AVAILABLE LOADS</span>
+              </a>
+
+              <a href="../apply/TransporterApplication.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container hover:bg-surface-container-high text-on-surface border border-primary font-label text-label-lg uppercase tracking-wider px-gutter-lg py-3.5 rounded transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">APPLY AS A TRANSPORTER</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Load Opportunity Preview -->
+      <section class="bg-surface py-section border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-widest">Available Transport Loads</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Featured Haulage Opportunity</h2>
+            </div>
+            <a href="../loads/AvailableLoads.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-hover transition-colors duration-state-change">
+              <span>Inspect All Loads &amp; Filters</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Load 01 Card -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-md p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+              <div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">LOAD 01 – MINING &amp; HAULAGE</h3>
+                <p class="font-mono text-mono-md text-primary mt-1" data-design-text-token="mono-md">Boshoek to City Deep · 185 kilometres one way</p>
+              </div>
+              <span data-component-id="badge-status-warning" data-component-type="badge" data-component-variant="warning" role="status" class="self-start sm:self-center inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-warning text-on-warning font-label text-label-sm uppercase">
+                <span data-design-text-token="label-sm">Example · Subject to Confirmation</span>
+              </span>
+            </header>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">Quantity</span>
+                <span class="font-mono text-mono-md text-on-surface mt-1 block">34 x Side Tipper</span>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">Route</span>
+                <span class="font-mono text-mono-md text-on-surface mt-1 block">Boshoek to City Deep</span>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">Rate</span>
+                <span class="font-mono text-mono-md text-primary mt-1 block">R300 per ton</span>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">Product</span>
+                <span class="font-mono text-mono-md text-on-surface mt-1 block">Chrome</span>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">Distance</span>
+                <span class="font-mono text-mono-md text-on-surface mt-1 block">185 km one way</span>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">Payment</span>
+                <span class="font-mono text-mono-md text-on-surface mt-1 block">50/50</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase mr-1">Requirements:</span>
+                <span class="bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm px-2.5 py-1 rounded">Spreadsheet</span>
+                <span class="bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm px-2.5 py-1 rounded">Truckpack</span>
+                <span class="bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm px-2.5 py-1 rounded">Tracker Logins</span>
+                <span class="bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm px-2.5 py-1 rounded">Driver&#39;s Numbers</span>
+                <span class="bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm px-2.5 py-1 rounded">Live Screenshot Location</span>
+              </div>
+              <a href="../apply/TransporterApplication.html?load=LOAD-01" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-gutter-sm bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg uppercase tracking-wider px-gutter-lg py-3 rounded transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+                <span data-design-text-token="label-lg">APPLY FOR THIS LOAD</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section id="about" class="bg-surface-container-low py-section border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm text-primary uppercase tracking-widest">About Luzize Trading</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Connecting Serious Transport Operators With Structured Haulage
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Luzize Trading (Pty) Ltd operates within the South African transport, logistics, mining, and haulage industry. Our focus is straightforward: connecting capable, compliant transport operators with verified mining and bulk haulage opportunities through clear terms and direct communication.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">hub</span>
+              <h3 class="font-title text-title-md text-on-surface">Professional Transport Coordination</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Structured dispatch alignment between mining sites, inland terminals, and fleet operators.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">engineering</span>
+              <h3 class="font-title text-title-md text-on-surface">Mining &amp; Haulage Opportunities</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Direct access to bulk mineral and chrome haulage contracts for compliant side-tipper fleets.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">handshake</span>
+              <h3 class="font-title text-title-md text-on-surface">Transporter Partnerships</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Long-term working relationships built for fleet owners who prioritize operational discipline.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">fact_check</span>
+              <h3 class="font-title text-title-md text-on-surface">Transparent Load Information</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Upfront clarity on routes, tonnage rates, distances, payment terms, and documentation.</p>
+            </div>
+            <div class="sm:col-span-2 bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">forum</span>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface">Reliable Communication</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-balance mt-1">Responsive WhatsApp and direct telephone coordination so transporters have accurate updates before wheels roll.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="bg-surface py-section border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span class="font-label text-label-sm text-primary uppercase tracking-widest">Core Capabilities</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Transport &amp; Logistics Services</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Service 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_2.png" alt="Mining transportation operations" class="w-full h-48 object-cover border-b border-outline-variant">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Mining Transportation</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Bulk ore and mineral movement supporting active South African mining corridors with strict site compliance.</p>
+              </div>
+            </article>
+
+            <!-- Service 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_3.png" alt="Chrome haulage side tipper truck" class="w-full h-48 object-cover border-b border-outline-variant">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Chrome Haulage</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Dedicated chrome concentrate and ore haulage linking mines to inland terminals such as City Deep.</p>
+              </div>
+            </article>
+
+            <!-- Service 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_4.png" alt="34-ton side tipper fleet" class="w-full h-48 object-cover border-b border-outline-variant">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Side Tipper Transportation</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">High-capacity 34-ton side tipper combinations deployed for efficient loading, transit, and rapid offloading.</p>
+              </div>
+            </article>
+
+            <!-- Service 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_5.png" alt="Logistics coordination and GPS tracking" class="w-full h-48 object-cover border-b border-outline-variant">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Logistics Coordination</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">End-to-end load scheduling, truckpack verification, and live GPS tracker monitoring across active routes.</p>
+              </div>
+            </article>
+
+            <!-- Service 5 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_6.png" alt="Transporter partnerships" class="w-full h-48 object-cover border-b border-outline-variant">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Transporter Partnerships</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Onboarding vetted fleet owners and sub-contractors ready to meet corporate mining haulage standards.</p>
+              </div>
+            </article>
+
+            <!-- Service 6 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_7.png" alt="Load opportunities at freight terminal" class="w-full h-48 object-cover border-b border-outline-variant">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Load Opportunities</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Curated load board publishing verified route specifications, tonnage rates, and payment structures.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust & Professionalism Section -->
+      <section class="bg-surface-container-low py-section border-b border-outline">
+        <div class="max-w-5xl mx-auto px-gutter-md lg:px-page-margin">
+          <div class="bg-surface-container border border-outline rounded-md p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-lg text-primary" aria-hidden="true">verified_user</span>
+              <div>
+                <span class="font-label text-label-sm text-primary uppercase tracking-widest block">Compliance &amp; Standards</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-md text-on-surface uppercase">SERIOUS TRANSPORTERS ONLY</h2>
+              </div>
+            </div>
+
+            <p class="font-body text-body-lg text-on-surface text-pretty">
+              Applicants must meet all specified documentation, tracking, and operational requirements—including complete fleet spreadsheets, valid truckpacks, active tracker logins, driver contact numbers, and live screenshot location—before being considered for transportation opportunities.
+            </p>
+
+            <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-warning shrink-0 mt-0.5" aria-hidden="true">info</span>
+              <p class="font-body text-body-md text-on-surface-variant">
+                <strong class="text-on-surface">Important Notice:</strong> Load availability, tonnage rates, route allocations, and payment arrangements are strictly subject to formal confirmation by Luzize Trading (Pty) Ltd prior to dispatch.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Us Section -->
+      <section id="contact" class="bg-surface py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <!-- Contact Details -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div>
+              <span class="font-label text-label-sm text-primary uppercase tracking-widest">Direct Dispatch &amp; Enquiries</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mt-1">Contact Luzize Trading</h2>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">Business</span>
+                <span class="font-title text-title-lg text-on-surface">Luzize Trading (Pty) Ltd</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">WhatsApp / Phone</span>
+                <span class="font-mono text-mono-md text-primary">+27 76 767 7494</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase block">Designated Email</span>
+                <span id="company-email-display" class="font-mono text-mono-md text-on-surface">operations@luzizetrading.co.za</span>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-gutter-sm pt-gutter-sm">
+                <a href="tel:+27767677494" class="flex-1 inline-flex items-center justify-center gap-gutter-sm bg-surface-container-high hover:bg-secondary border border-primary text-on-surface font-label text-label-lg py-3 px-gutter-md rounded transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+                  <span>Click to Call</span>
+                </a>
+                <a href="https://wa.me/27767677494" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-gutter-sm bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg py-3 px-gutter-md rounded transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span>WhatsApp Chat</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Business Enquiry Form -->
+          <div class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-md p-gutter-lg lg:p-gutter-xl">
+            <h3 class="font-headline text-headline-md text-on-surface mb-gutter-sm">Business &amp; Load Enquiry</h3>
+            <p class="font-body text-body-md text-on-surface-variant mb-gutter-lg">
+              Send a direct business enquiry or route question. For transporter fleet applications, use our dedicated <a href="../apply/TransporterApplication.html" class="text-primary underline">Transporter Application Form</a>.
+            </p>
+
+            <form id="contact-enquiry-form" novalidate class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-on-surface">Full Name *</span>
+                  <input type="text" name="name" required placeholder="Your full name" class="w-full bg-surface-container-low border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-on-surface placeholder-on-surface-variant rounded px-gutter-md py-3 font-body text-body-md">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-on-surface">Phone / WhatsApp *</span>
+                  <input type="tel" name="phone" required placeholder="+27 ..." class="w-full bg-surface-container-low border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-on-surface placeholder-on-surface-variant rounded px-gutter-md py-3 font-body text-body-md">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-on-surface">Email Address *</span>
+                <input type="email" name="email" required placeholder="you@company.co.za" class="w-full bg-surface-container-low border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-on-surface placeholder-on-surface-variant rounded px-gutter-md py-3 font-body text-body-md">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-on-surface">Enquiry Details *</span>
+                <textarea name="message" rows="4" required placeholder="Tell us about your haulage requirement or fleet enquiry..." class="w-full bg-surface-container-low border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-on-surface placeholder-on-surface-variant rounded px-gutter-md py-3 font-body text-body-md"></textarea>
+              </label>
+
+              <div id="contact-form-status" hidden role="alert" class="p-gutter-md rounded border"></div>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg uppercase tracking-wider px-gutter-lg py-3 rounded transition-colors duration-state-change">
+                  <span>Send Enquiry</span>
+                </button>
+                <span class="font-label text-label-sm text-on-surface-variant">Direct WhatsApp available: +27 76 767 7494</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-surface-container-low border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-title-lg text-on-surface">LUZIZE TRADING (Pty) Ltd</span>
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest">&#34;Serious Transporters Only&#34;</span>
+          <p class="font-body text-body-md text-on-surface-variant mt-1">
+            South African mining, chrome haulage, and side tipper transport coordination.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-lg text-on-surface uppercase">Quick Links</span>
+          <nav class="grid grid-cols-2 gap-gutter-sm" aria-label="Footer navigation">
+            <a href="Home.html" class="font-body text-body-md text-on-surface-variant hover:text-primary">Home</a>
+            <a href="#about" class="font-body text-body-md text-on-surface-variant hover:text-primary">About Us</a>
+            <a href="#services" class="font-body text-body-md text-on-surface-variant hover:text-primary">Services</a>
+            <a href="../loads/AvailableLoads.html" class="font-body text-body-md text-on-surface-variant hover:text-primary">Available Loads</a>
+            <a href="../apply/TransporterApplication.html" class="font-body text-body-md text-on-surface-variant hover:text-primary">Apply Now</a>
+            <a href="#contact" class="font-body text-body-md text-on-surface-variant hover:text-primary">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-lg text-on-surface uppercase">Direct Contact</span>
+          <a href="https://wa.me/27767677494" target="_blank" rel="noopener noreferrer" class="font-mono text-mono-md text-primary hover:underline">
+            WhatsApp: +27 76 767 7494
+          </a>
+          <a href="tel:+27767677494" class="font-mono text-mono-md text-on-surface-variant hover:text-on-surface">
+            Phone: +27 76 767 7494
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-label-sm text-on-surface-variant">© 2026 Luzize Trading (Pty) Ltd. All Rights Reserved.</p>
+          <p class="font-label text-label-sm text-on-surface-variant">South Africa</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/27767677494" target="_blank" rel="noopener noreferrer" aria-label="Chat with Luzize Trading on WhatsApp" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-gutter-sm bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg px-gutter-md py-3 rounded-full shadow-lg transition-transform duration-state-change hover:scale-105">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span class="hidden sm:inline">WhatsApp</span>
+    </a>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var form = document.getElementById('contact-enquiry-form');
+      var statusBox = document.getElementById('contact-form-status');
+      if (form && statusBox) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var data = new FormData(form);
+          var name = (data.get('name') || '').toString().trim();
+          var phone = (data.get('phone') || '').toString().trim();
+          var email = (data.get('email') || '').toString().trim();
+          var message = (data.get('message') || '').toString().trim();
+
+          if (!name || !phone || !email || !message || email.indexOf('@') === -1) {
+            statusBox.removeAttribute('hidden');
+            statusBox.className = 'p-gutter-md rounded border border-error bg-surface-container-low text-on-surface font-body text-body-md';
+            statusBox.textContent = 'Please complete all required fields with a valid email address before sending.';
+            return;
+          }
+
+          var endpoint = window.LUZIZE_CONTACT_ENDPOINT || '';
+          if (!endpoint) {
+            var waText = encodeURIComponent('Business Enquiry from ' + name + ' (' + phone + ', ' + email + '): ' + message);
+            statusBox.removeAttribute('hidden');
+            statusBox.className = 'p-gutter-md rounded border border-warning bg-surface-container-low text-on-surface font-body text-body-md flex flex-col gap-gutter-sm';
+            statusBox.innerHTML = '<span>No backend email API is connected on this static preview. Your enquiry was not simulated as sent.</span><a href="https://wa.me/27767677494?text=' + waText + '" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-xs bg-primary text-on-primary font-label text-label-lg px-gutter-md py-2 rounded">Send Enquiry via WhatsApp</a>';
+            return;
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
